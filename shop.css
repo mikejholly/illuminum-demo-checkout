@@ -1,0 +1,18 @@
+* { box-sizing: border-box; }
+body { margin: 0; background: #f6f4ed; color: #1d342e; font: 16px/1.45 system-ui, sans-serif; }
+header, article, p { display: flex; align-items: center; gap: 16px; }
+header, p { justify-content: space-between; }
+header { padding: 20px 6vw; border-bottom: 1px solid #d5d8cf; }
+header b { font: bold 24px Georgia, serif; letter-spacing: -1px; }
+header span, small { display: block; color: #57695f; font-size: 14px; }
+main { max-width: 520px; padding: 40px 16px; margin: auto; }
+h1 { margin: 0 0 24px; font: 48px Georgia, serif; letter-spacing: -2px; }
+section { padding: 24px; background: #fff; border-radius: 16px; }
+article { margin-bottom: 16px; }
+article b { margin-left: auto; }
+i { width: 54px; height: 70px; background: radial-gradient(circle at 55% 30%, #ffe9a8 14%, transparent 15%), linear-gradient(155deg,#e89364 50%,#23505d 51% 65%,#639e97 66%); }
+article + article i { background: radial-gradient(ellipse at 0 100%,#c46448 45%,transparent 46%), linear-gradient(25deg,#eda460 50%,#ffe7bc 51%); }
+.total { border-top: 1px solid #d5d8cf; padding-top: 16px; font-size: 20px; font-weight: 700; }
+button { width: 100%; padding: 14px; background: #174c3c; color: white; font: inherit; font-weight: 600; border: none; border-radius: 8px; cursor: pointer; }
+button:hover { background: #10392d; }
+@media (max-width: 420px) { header span { display: none; } section { padding: 16px; } }
