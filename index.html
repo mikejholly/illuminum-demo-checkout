@@ -12,13 +12,29 @@
   <header><b>◩ &nbsp; Ridge Press</b><span>Independent prints</span></header>
   <main>
     <h1>Checkout</h1>
-    <section aria-label="Your order">
-      <article><i aria-hidden="true"></i><div><strong>High tide</strong><small>Risograph · 12 × 16 in</small></div><b>$32</b></article>
-      <article><i aria-hidden="true"></i><div><strong>Dune walk</strong><small>Letterpress · 8 × 10 in</small></div><b>$16</b></article>
-      <p>Prints <span>$48</span></p>
-      <p>Standard shipping <span>$6</span></p>
-      <p class="total">Total <output id="total"></output></p>
-      <button>Place demo order</button>
+    <form id="checkout">
+      <fieldset>
+        <legend>How would you like your prints?</legend>
+        <div id="methods"></div>
+        <aside id="pickup" hidden>Collect at the Ridge Press studio, 14 Bay Lane. Bring your order confirmation.</aside>
+      </fieldset>
+      <section aria-label="Your order">
+        <h2>Order summary</h2>
+        <article><i aria-hidden="true"></i><div><strong>High tide</strong><small>Risograph · 12 × 16 in</small></div><b>$32</b></article>
+        <article><i aria-hidden="true"></i><div><strong>Dune walk</strong><small>Letterpress · 8 × 10 in</small></div><b>$16</b></article>
+        <p>Prints <span>$48</span></p>
+        <div aria-live="polite" aria-atomic="true">
+          <p><span id="method"></span><span id="fee"></span></p>
+          <p class="total">Total <output id="total"></output></p>
+        </div>
+        <button type="submit">Place demo order</button>
+      </section>
+    </form>
+    <section id="receipt" hidden tabindex="-1">
+      <h2>Demo order confirmed</h2>
+      <p id="confirmation"></p>
+      <div id="instructions"></div>
+      <button type="button">Back to checkout</button>
     </section>
   </main>
 </body>
