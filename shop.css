@@ -5,7 +5,7 @@ header, p { justify-content: space-between; }
 header { padding: 20px 6vw; border-bottom: 1px solid #d5d8cf; }
 header b { font: bold 24px Georgia, serif; letter-spacing: -1px; }
 header span, small { display: block; color: #57695f; font-size: 14px; }
-main { max-width: 520px; padding: 40px 16px; margin: auto; }
+main { max-width: 940px; padding: 40px 16px; margin: auto; }
 h1 { margin: 0 0 24px; font: 48px Georgia, serif; letter-spacing: -2px; }
 section { padding: 24px; background: #fff; border-radius: 16px; }
 article { margin-bottom: 16px; }
@@ -16,3 +16,20 @@ article + article i { background: radial-gradient(ellipse at 0 100%,#c46448 45%,
 button { width: 100%; padding: 14px; background: #174c3c; color: white; font: inherit; font-weight: 600; border: none; border-radius: 8px; cursor: pointer; }
 button:hover { background: #10392d; }
 @media (max-width: 420px) { header span { display: none; } section { padding: 16px; } }
+
+form:not([hidden]) { display: grid; gap: 40px; grid-template-columns: 1.1fr 1fr; align-items: start; }
+fieldset { border: 0; margin: 0; padding: 0; min-width: 0; }
+legend, h2 { padding: 0; margin: 0 0 20px; font: 26px Georgia, serif; letter-spacing: -0.7px; }
+label { display: flex; align-items: center; gap: 12px; padding: 17px 14px; margin-bottom: 12px; background: white; border: 2px solid transparent; border-radius: 12px; cursor: pointer; }
+label:has(:checked) { background: #e7f0e6; border-color: #276146; }
+input { margin: 0; width: 18px; height: 18px; accent-color: #174c3c; }
+label b { margin-left: auto; }
+aside { padding: 14px; border-left: 4px solid #c46448; background: #fff1df; }
+#receipt { max-width: 480px; }
+#instructions { margin-bottom: 24px; }
+@media (max-width: 760px) {
+  main { max-width: 500px; padding-top: 22px; }
+  form:not([hidden]) { grid-template-columns: minmax(0, 1fr); gap: 16px; }
+  legend { font-size: 22px; }
+  label { padding: 12px; gap: 8px; }
+}
